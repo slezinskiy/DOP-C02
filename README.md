@@ -11,6 +11,8 @@
 | 🪤 [tricky-questions.md](tricky-questions.md) | 13 типів пасток з поясненням і списком питань для кожної |
 | 📚 [glossary.md](glossary.md) | ~85 визначень сервісів і понять + питання, де кожне зустрічається |
 | ❓ [typical-questions.md](typical-questions.md) | 57 типових сценаріїв іспиту, включно з новими можливостями AWS, яких немає в дампах |
+| 📘 [course/](course/README.md) | Визначення до кожної з 242 лекцій курсу Maarek, з позначкою пройдено/ні і посиланнями на питання |
+| 🎓 [course-plan.md](course-plan.md) | План на решту курсу Maarek (172 лекції): 10 днів, до кожного блоку — питання з дампів, плюс довідка з тем, яких немає в гайдах |
 | 💡 [exam-tips.md](exam-tips.md) | Формат, тайм-менеджмент, слова-критерії, таблиця лімітів, назви, що плутають, план підготовки |
 | 🗃️ [data/questions.json](data/questions.json) | Усі питання в JSON (для власних скриптів / флеш-карток) |
 
@@ -52,6 +54,8 @@
 ├── tricky-questions.md
 ├── typical-questions.md
 ├── exam-tips.md
+├── course/                  ← визначення до кожної лекції курсу
+├── course-plan.md
 └── data/questions.json
 ```
 
